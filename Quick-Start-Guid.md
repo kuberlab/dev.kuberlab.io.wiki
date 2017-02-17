@@ -32,8 +32,40 @@ Just fork our base kubernetes cluster template to your source system that your c
 Look at fix for cloud infrastructure.  
 Your clusters description in clusters.yaml:
 ```
-    - Account: testcluster-158807 ##Accout name from your connected Service Accounts that will be use to connect to cloud provider. 
+    - Account: testcluster-158807 ##Accout name from your connected Service Accounts 
+                                  ##that will be use to connect to cloud provider. 
       Name: master-test ##Cluster name
       Provider: google ##Name of provicer
       Src: master-test.yaml ##Cluster resource description
+```
+Your cluster resource description in {ClusterName}.yaml (master-test.yaml):
+```
+name: "master-test" ##Cluster Name
+zone: asia-east1-a ##Zone where your cluster will be up
+instances:
+  - name: front ##Instance group name
+    count: 1 ##Number of instance on that group
+    labels:##Labels that will be set on each instance
+           ##from this group inside kubernetes cluster
+      type: front
+      class: fast1
+    instance_type: n1-standard-2 ##Instance type. 
+                                 ##See documentation of your cluster provider.
+    volumes: ##Volumes that will be attached to the instances.
+             ##See documentation of your cluster provider.
+      - boot: true
+        autoDelete: true
+        initializeParams:
+          diskSizeGb: "16"
+  - name: db
+    count: 1
+    labels:
+      type: db
+      test: ok3
+    instance_type: n1-standard-2
+    volumes:
+      - boot: true
+        autoDelete: true
+        initializeParams:
+          diskSizeGb: "32"
 ```
