@@ -1,8 +1,8 @@
-# Quick Start Guid
+# Quick Start Guide
 
 ## Kuberlab Basics
 
-This tutorial provides a step-by-step guid of the basics of the Kuberlab.io cloud management platform. This tutorial contains base information about main features of our cloud automation platform. It will help you to automate of following operations:
+This tutorial provides a step-by-step guide of the basics of the Kuberlab.io cloud management platform. This tutorial contains base information about main features of our cloud automation platform. It will help you to automate of following operations:
 * Infrastructure managment
 * Application management
 * Deployment you applications
@@ -16,7 +16,7 @@ First of all you need login to our system and configure your account to allow us
 * Login using provided type of accounts
 * Open your account settings page https://dev.kuberlab.io/settings/my
 * Configure you source system that you using for store you application description(kubernetes charts) and description of your cloud of infructructure. Setting->YourName->Services->Add Service
-* Configure access to your google cloud or amazon cloud. Please look [...] for instruction how to setup your google cloud and [...] to work on amazon. Setting->YourName->Service Accounts->Add Account
+* Configure access to your google cloud or amazon cloud. Please look [...] for instruction how to setup your google cloud(please don't forget to enable cloud engine api) and [...] to work on amazon. Setting->YourName->Service Accounts->Add Account
 
 Well now your account is done. Also you can create new organization and invite your friends and coworkers to it.
 
@@ -29,8 +29,8 @@ Just fork our base kubernetes cluster template to your source system that your c
 * [Google template from bitbucket](https://github.com/kuberlab/GCEClusterDemo)
 * [Amazon template from bitbucket](https://github.com/kuberlab/GCEClusterDemo)
 
-Look at fix for cloud infrastructure.  
-Your clusters description in clusters.yaml:
+Look and fix your cloud infrastructure.  
+Your clusters description in the clusters.yaml:
 ```
     - Account: testcluster-158807 ##Accout name from your connected Service Accounts 
                                   ##that will be use to connect to cloud provider. 
@@ -38,7 +38,7 @@ Your clusters description in clusters.yaml:
       Provider: google ##Name of provicer
       Src: master-test.yaml ##Cluster resource description
 ```
-Your cluster resource description in {ClusterName}.yaml (master-test.yaml):
+Your cluster resource description in the {ClusterName}.yaml (master-test.yaml):
 ```
 name: "master-test" ##Cluster Name
 zone: asia-east1-a ##Zone where your cluster will be up
