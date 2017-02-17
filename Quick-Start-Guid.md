@@ -31,7 +31,9 @@ Just fork our base kubernetes cluster template to your source system that your c
 
 Look at fix for cloud infrastructure.  
 Your clusters description in clusters.yaml:
+```
     - Account: testcluster-158807 ##Accout name from your connected Service Accounts that will be use to connect to cloud provider. 
       Name: master-test ##Cluster name
       Provider: google ##Name of provicer
       Src: master-test.yaml ##Cluster resource description
+```
