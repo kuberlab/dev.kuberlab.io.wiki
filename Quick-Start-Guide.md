@@ -69,3 +69,57 @@ instances:
         initializeParams:
           diskSizeGb: "32"
 ```
+
+Now you are ready to create your cluster based on this definition:
+* Open your main dashboard https://dev.kuberlab.io and choose any of you team/account; 
+* Press "Add->Add project" button (blue button at bottom left corner of your screen);
+* Fill all required fill and your are almost done.
+
+Now you could start you clusters....
+
+## Create your first kubernetes chart
+Kubernetes [chart](https://github.com/kubernetes/helm/blob/master/docs/charts.md) is required to deploy application to cluster. There is three way how you can use kubernetes chart:
+* Use any existing chart [catalog](https://github.com/kubernetes/helm/blob/master/docs/chart_repository.md);
+* Use any existing chart from our [catalog](https://dev.kuberlab.io/catalog);
+* Create you own chart.  
+
+Following steps are required to create your own chart:
+* Create repository on you source provider(github or bitbucket) that you have already contacted as source account, or use any existing one. Place [chart definition]((https://github.com/kubernetes/helm/blob/master/docs/charts.md) to this repository, you can place all files ether to the root directory or to a subfolder;
+* Open your main dashboard https://dev.kuberlab.io and choose any of you team/account; 
+* Press "Add->Add chart" button (blue button at bottom left corner of your screen);
+* Fill all required fill and that's it.
+
+## Create and deploy application.
+
+"applications.yaml" file in the your project repository is a description of applications and their continues delivery lifecycle.
+```
+- name: wev
+  charts:
+    - name: demo-web-server ##chart name
+      src: https://github.com/kuberlab/demo-web-server/Chart ##reference to chart source,
+      ## kuberlab.io catalog or external helm chart repository
+      version: "*" ##Version of chart. 
+      clusters: ##List of clusters 
+        - master-test
+      configuration: ##Chart configuration. Take a Look at chart definition.
+        values:
+          Name: demo
+          Component: demo-server
+          ServerVersion: 1.2.0
+          Replicas: 1
+          CpuRequests: "25m"
+          MemoryRequests: "64Mi"
+          CpuLimits: "200m"
+          MemoryLimits: "64Mi"
+          Image:
+            kuberlab.io/image:
+              Name: kuberlab/demo-web-server
+              CandidateTag: "*"
+- name: wordpress
+  charts:
+    - name: wordpress
+      src: https://dev.kuberlab.io/kuberlab/wordpress
+      version: "*"
+      clusters:
+        - master-test
+```
