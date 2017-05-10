@@ -41,18 +41,18 @@ Your clusters description in the clusters.yaml:
 Your cluster resource description in the {ClusterName}.yaml (master-test.yaml):
 ```
 zone: us-east-1a #AWS or Google zone.
-#http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html
-#https://cloud.google.com/compute/docs/regions-zones/regions-zones
+                #http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html
+                #https://cloud.google.com/compute/docs/regions-zones/regions-zones
 region: us-east-1 #AWS,Google region
 master_type: m4.xlarge #Instance type. Cloud provider specific.
-#https://cloud.google.com/compute/docs/machine-types
-#https://aws.amazon.com/ec2/instance-types/
+                #https://cloud.google.com/compute/docs/machine-types
+                #https://aws.amazon.com/ec2/instance-types/
 master_disk_type: gp2 #Master disk type
-#https://cloud.google.com/compute/docs/disks/
-#http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSVolumeTypes.html
+                #https://cloud.google.com/compute/docs/disks/
+                #http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSVolumeTypes.html
 master_disk_size: 16 #Disck size un GB. 16 is minimum
 replication_zones: #used to run high avalability kuberenetes cluster.
-  #You can masters in different zones.
+                    #You can masters in different zones.
   - us-east-1a #second master
   - us-east-1a #third master ...
 kuberenetes_version: stable #Wich version do you want? stable,1.6.1, etc...
