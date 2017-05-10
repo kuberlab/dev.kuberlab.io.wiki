@@ -40,34 +40,42 @@ Your clusters description in the clusters.yaml:
 ```
 Your cluster resource description in the {ClusterName}.yaml (master-test.yaml):
 ```
-name: "master-test" ##Cluster Name
-zone: asia-east1-a ##Zone where your cluster will be up
-instances:
-  - name: front ##Instance group name
-    count: 1 ##Number of instance on that group
-    labels:##Labels that will be set on each instance
-           ##from this group inside kubernetes cluster
-      type: front
-      class: fast1
-    instance_type: n1-standard-2 ##Instance type. 
-                                 ##See documentation of your cluster provider.
-    volumes: ##Volumes that will be attached to the instances.
-             ##See documentation of your cluster provider.
-      - boot: true
-        autoDelete: true
-        initializeParams:
-          diskSizeGb: "16"
-  - name: db
-    count: 1
-    labels:
-      type: db
-      test: ok3
-    instance_type: n1-standard-2
-    volumes:
-      - boot: true
-        autoDelete: true
-        initializeParams:
-          diskSizeGb: "32"
+zone: us-east-1a #AWS or Google zone.
+#http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html
+#https://cloud.google.com/compute/docs/regions-zones/regions-zones
+region: us-east-1 #AWS,Google region
+master_type: m4.xlarge #Instance type. Cloud provider specific.
+#https://cloud.google.com/compute/docs/machine-types
+#https://aws.amazon.com/ec2/instance-types/
+master_disk_type: gp2 #Master disk type
+#https://cloud.google.com/compute/docs/disks/
+#http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSVolumeTypes.html
+master_disk_size: 16 #Disck size un GB. 16 is minimum
+replication_zones: #used to run high avalability kuberenetes cluster.
+  #You can masters in different zones.
+  - us-east-1a #second master
+  - us-east-1a #third master ...
+kuberenetes_version: stable #Wich version do you want? stable,1.6.1, etc...
+storage: #optional configure external nfs. We will crate it for you.
+  instance_count: 1 #numer if instance
+  instance_type: m4.xlarge
+  disk_type: gp2 ##
+  disk_size: 16 ## GB
+  storage_type: nfs-server ##Curently only nfs server is sipported
+instances: #minion instance groups
+  - name: test #group name
+    count: 3 #number nodes(intsaces) in the group
+    labels: #labels to assign kuberenetes node inside kuberenetes.
+      db: "yes"
+      es: "yes"
+    instance_type: m4.xlarge #Instance type. Cloud provider specific.
+    volumes: #Voumes description
+      #
+      - DeviceName: "/dev/sda1" #Mount path
+        Ebs:
+          DeleteOnTermination: true #Dop disk after node terminated
+          VolumeSize: 50 #Size in GB
+          VolumeType: gp2 #Type(aka class)
 ```
 
 Now you are ready to create your cluster based on this definition:
