@@ -2,20 +2,20 @@
 
 ## Kuberlab Basics
 
-This tutorial provides a step-by-step guide of the basics of the Kuberlab.io cloud management platform. This tutorial contains base information about main features of our cloud automation platform. It will help you to automate of following operations:
-* Infrastructure managment
+This tutorial provides a step-by-step guide of the basics of the Kuberlab.io Application Management Platform. This tutorial contains basic information about main features of our cloud automation platform. It will help you to automate following operations:
+* Infrastructure management
 * Application management
-* Deployment you applications
+* Deployment of your applications
 * Using public application in your cloud
 
 ## Prerequisites
 
-First of all you need login to our system and configure your account to allow us to perform all cloud automation on behalf of you.
+First of all you need to login to our system and configure your account to allow us to perform all cloud automation on behalf of you.
 
 * Open https://dev.kuberlab.io
-* Login using provided type of accounts
+* Login using one of the requested types of account
 * Open your account settings page https://dev.kuberlab.io/settings/my
-* Configure you source system that you using for store you application description(kubernetes charts) and description of your cloud of infructructure. Setting->YourName->Services->Add Service
+* Configure you source system that you are using to store you application description (Kubernetes charts) and  your infrastructure description. Setting->Your Name->Services->Add Service
 * Configure access to your google cloud or amazon cloud. Please look [...] for instruction how to setup your google cloud(please don't forget to enable cloud engine api) and [...] to work on amazon. Setting->YourName->Service Accounts->Add Account
 
 Well now your account is done. Also you can create new organization and invite your friends and coworkers to it.
