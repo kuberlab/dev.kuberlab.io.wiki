@@ -2,7 +2,7 @@
 
 ## Kuberlab Basics
 
-This tutorial provides a step-by-step guide of the basics of the Kuberlab.io Application Management Platform. This tutorial contains basic information about main features of our cloud automation platform. It will help you to automate following operations:
+This tutorial provides a step-by-step guide for the basic use of Kuberlab.io Application Management Platform. Tutorial contains basic information about main features of our cloud automation product. It will help you to automate following operations:
 * Infrastructure management
 * Application management
 * Deployment of your applications
