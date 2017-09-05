@@ -1,5 +1,8 @@
-# Quick Start Guide
 
+
+!!! Our apologies, this guide contains outdated material. The new Quick Start Guide will be published shortly.!!!
+
+# Quick Start Guide 
 ## Kuberlab Basics
 
 This tutorial provides a step-by-step guide for the basic use of Kuberlab.io Application Management Platform. Tutorial contains information about main features of our cloud automation product. It will help you to automate following operations:
