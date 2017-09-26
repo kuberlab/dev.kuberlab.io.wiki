@@ -7,20 +7,23 @@ This tutorial provides a step-by-step guide for the basic initial setup of the K
 * Using public applications in your cloud
 
 ## Prerequisites
+1. Source code account (one of Google, Github, Gitlab and Bitbucket).(Required for advance)
+2. Target cluster system to run the applications on (one of AWS, GCP or local server(s)).
+3. Model source code in Python or R.
+4. Kuberlab account (see how to get one below).
 
-1 Source code account (one of Google, Github, Gitlab and Bitbucket).(Required for advance)
-2 Target cluster system to run the applications on (one of AWS, GCP or local server(s)).
-3 Model source code in Python or R.
-4 Kuberlab account (see how to get one below).
+## Kuberlab Account Creation
+A Kuberlab account is needed to use the platform. Once this is created, you will be able to log into our system and configure your source and target cluster accounts to allow us to perform all cloud automation on your behalf.
+
+Follow the procedure below to set up your Kuberlab account:
+1. Go to the web page: https://go.kuberlab.io
+2. From the source code account choices, pick the one that you wish to use (the choices are Google, Github, Gitlab and Bitbucket) or Press SignUP button to create Kuberlab hosted account.
+
+3. You are sent to the login screen for your choice (if you aren’t logged in already there). Log into your account. If you are already logged into your source account, this is then linked automatically.
+4. Go to the ‘settings’ tab (click your login name at upper right, and then ‘settings’). Or, go to this link: https://go.kuberlab.io/settings/my
 
 
-* Open https://dev.kuberlab.io
-* Login using one of the requested types of account
-* Open your account settings page https://dev.kuberlab.io/settings/my
-* Configure you source system that you are using to store you application description (Kubernetes charts) and  your infrastructure description. Setting->Your Name->Services->Add Service
-* Configure access to your google cloud or amazon cloud. Please look [...] for instruction how to setup your google cloud(please don't forget to enable cloud engine api) and [...] to work on amazon. Setting->YourName->Service Accounts->Add Account
 
-Well now your account is done. Also you can create new organization and invite your friends and coworkers to it.
 
 
 ## Create your first kubernetes cluster
