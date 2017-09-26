@@ -34,13 +34,13 @@ Follow the procedure below to set up your Kuberlab account:
 
 3. You are sent to the login screen for your choice (if you aren’t logged in already there). Log into your account. If you are already logged into your source account, this is then linked automatically.
 
-4. Go to the ‘settings’ tab (click your login name at upper right, and then ‘settings’). Or, go to this link: [https://go.kuberlab.io/settings/my](https://go.kuberlab.io/settings/my). ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
+4. Go to the ‘settings’ tab (click your login name at upper right, and then ‘settings’). Or, go to this link: [https://go.kuberlab.io/settings/my](https://go.kuberlab.io/settings/my). ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_1.png)
 
-5. Under ‘Services’, configure your source system that contains your application source. ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
+5. Under ‘Services’, configure your source system that contains your application source. ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_2.png)
 
 6. Under ‘Service Accounts’, configure your cloud where you will run your cluster. Currently, Google Cloud, AWS, and local Kubernetes clusters are supported.
 
-![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
+![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_3.png)
 
 ## Create a Project
 
@@ -48,21 +48,21 @@ Before you can do anything with an application, you need to create a project.
 
 1. From the main tab (click ‘Kuberlab’ at top left), click the button "Create first project".
 
-![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
+![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_4.png)
 
 2. Provide the link to your repository, and the name of the branch, and click ‘save’.
 
-![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
+![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_5.png)
 
-Your project is now created.![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
+Your project is now created.![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_6.png)
 
 ## Add a Cluster
 
 To run your application, you first need to add a cluster to your project. Before you do this, make sure that your Service Account has been added.
 
-1. Go to the ‘Clusters’ tab under your project, and click ‘Add Cluster’. You need to name your cluster, choose the Service Account that the cluster will run in (AWS, GCP etc), and provide a file name – this will be a yaml file describing the cluster that gets added to your repository along with another file called ‘clusters.yaml’ that contains a list of clusters that you added. ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png) ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
+1. Go to the ‘Clusters’ tab under your project, and click ‘Add Cluster’. You need to name your cluster, choose the Service Account that the cluster will run in (AWS, GCP etc), and provide a file name – this will be a yaml file describing the cluster that gets added to your repository along with another file called ‘clusters.yaml’ that contains a list of clusters that you added. ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_7.png) ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_8.png)
 
-2. Once the cluster is added, it needs to be started. Click on the 3 vertical dots to the right of the cluster status, and under actions, click ‘start’. If the cluster starts successfully, the status will change to ‘Running’. ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
+2. Once the cluster is added, it needs to be started. Click on the 3 vertical dots to the right of the cluster status, and under actions, click ‘start’. If the cluster starts successfully, the status will change to ‘Running’. ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_9.png)
 
 3. If the cluster does not start, check the log under ‘Tasks’. The logs are named by cluster name, and the latest is at the top. Click the ‘+’ to expand the log.
 
@@ -88,7 +88,7 @@ A Kubernetes [chart](https://github.com/kubernetes/helm/blob/master/docs/charts.
 
 The easier way to create and deploy an application is to use the chart from an existing application in the Kuberlab catalog, and then modify it for your own. You can create an application by adding a model from the main Kuberlab screen, under the ‘Models’ tab. Click "Create ML model".
 
-![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
+![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_10.png)
 
 1. Select an application from the recommended list. You can also select one from the Catalog (link on top tab). The ‘tensorflow’ application is a good one to select if you don’t know what to use. Hit ‘next’.
 
