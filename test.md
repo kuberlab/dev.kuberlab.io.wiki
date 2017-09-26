@@ -28,19 +28,19 @@ A Kuberlab account is needed to use the platform. Once this is created, you will
 
 Follow the procedure below to set up your Kuberlab account:
 
-1. Go to the web page: [https://](https://dev.kuberlab.io)[go](https://dev.kuberlab.io)[.kuberlab.io](https://dev.kuberlab.io)
+1. Go to the web page: [https://go.kuberlab.io](https://dev.kuberlab.io)
 
-2. From the source code account choices, pick the one that you wish to use (the choices are Email, Google, Github, Gitlab and Bitbucket).![image alt text](image_0.png)
+2. From the source code account choices, pick the one that you wish to use (the choices are Email, Google, Github, Gitlab and Bitbucket). ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
 
 3. You are sent to the login screen for your choice (if you aren’t logged in already there). Log into your account. If you are already logged into your source account, this is then linked automatically.
 
-4. Go to the ‘settings’ tab (click your login name at upper right, and then ‘settings’). Or, go to this link: [https://dev.kuberlab.io/settings/my](https://dev.kuberlab.io/settings/my)![image alt text](image_1.png)
+4. Go to the ‘settings’ tab (click your login name at upper right, and then ‘settings’). Or, go to this link: [https://go.kuberlab.io/settings/my](https://go.kuberlab.io/settings/my). ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
 
-5. Under ‘Services’, configure your source system that contains your application source. ![image alt text](image_2.png)
+5. Under ‘Services’, configure your source system that contains your application source. ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
 
 6. Under ‘Service Accounts’, configure your cloud where you will run your cluster. Currently, Google Cloud, AWS, and local Kubernetes clusters are supported.
 
-![image alt text](image_3.png)
+![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
 
 ## Create a Project
 
@@ -48,21 +48,21 @@ Before you can do anything with an application, you need to create a project.
 
 1. From the main tab (click ‘Kuberlab’ at top left), click the button "Create first project".
 
-![image alt text](image_4.png)
+![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
 
 2. Provide the link to your repository, and the name of the branch, and click ‘save’.
 
-![image alt text](image_5.png)
+![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
 
-Your project is now created.![image alt text](image_6.png)
+Your project is now created.![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
 
 ## Add a Cluster
 
 To run your application, you first need to add a cluster to your project. Before you do this, make sure that your Service Account has been added.
 
-1. Go to the ‘Clusters’ tab under your project, and click ‘Add Cluster’. You need to name your cluster, choose the Service Account that the cluster will run in (AWS, GCP etc), and provide a file name – this will be a yaml file describing the cluster that gets added to your repository along with another file called ‘clusters.yaml’ that contains a list of clusters that you added. ![image alt text](image_7.png)![image alt text](image_8.png)
+1. Go to the ‘Clusters’ tab under your project, and click ‘Add Cluster’. You need to name your cluster, choose the Service Account that the cluster will run in (AWS, GCP etc), and provide a file name – this will be a yaml file describing the cluster that gets added to your repository along with another file called ‘clusters.yaml’ that contains a list of clusters that you added. ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png) ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
 
-2. Once the cluster is added, it needs to be started. Click on the 3 vertical dots to the right of the cluster status, and under actions, click ‘start’. If the cluster starts successfully, the status will change to ‘Running’.![image alt text](image_9.png)
+2. Once the cluster is added, it needs to be started. Click on the 3 vertical dots to the right of the cluster status, and under actions, click ‘start’. If the cluster starts successfully, the status will change to ‘Running’. ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
 
 3. If the cluster does not start, check the log under ‘Tasks’. The logs are named by cluster name, and the latest is at the top. Click the ‘+’ to expand the log.
 
@@ -77,10 +77,10 @@ zone: us-east-1a  ## change to us-east-1b
 ## Configure the Default Storage
 
 Under the Storage tab, click on the cluster description under "Account / Master IP". This opens up a form to configure the default storage. Enter ‘default’ for the ‘Name’ and ‘Ident’ fields, click the box for ‘Default’, and for the ‘Server’, enter the NFS DNS Name from the cluster start log found under the ‘Tasks’ tab. The entry should look like the lines below, and the highlighted portion is the part that goes for the ‘Server’ entry. Default storage is automatically configured for AWS. For private clusters, it needs to be created using the IP address of the storage.
-
+```
 2017-09-11T21:14:05Z     [INFO]    === NFS ===
-
 2017-09-11T21:14:05Z     [INFO]    NFS DNS Name: fs-c1630b88.efs.us-east-1.amazonaws.com
+```
 
 **Create and Deploy the Application**
 
@@ -88,7 +88,7 @@ A Kubernetes [chart](https://github.com/kubernetes/helm/blob/master/docs/charts.
 
 The easier way to create and deploy an application is to use the chart from an existing application in the Kuberlab catalog, and then modify it for your own. You can create an application by adding a model from the main Kuberlab screen, under the ‘Models’ tab. Click "Create ML model".
 
-![image alt text](image_10.png)
+![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
 
 1. Select an application from the recommended list. You can also select one from the Catalog (link on top tab). The ‘tensorflow’ application is a good one to select if you don’t know what to use. Hit ‘next’.
 
