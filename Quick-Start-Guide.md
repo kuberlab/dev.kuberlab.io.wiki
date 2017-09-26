@@ -1,19 +1,18 @@
-
-
-!!! Our apologies, this guide contains outdated material. The new Quick Start Guide will be published shortly.!!!
-
 # Quick Start Guide 
 ## Kuberlab Basics
-
-This tutorial provides a step-by-step guide for the basic use of Kuberlab.io Application Management Platform. Tutorial contains information about main features of our cloud automation product. It will help you to automate following operations:
+This tutorial provides a step-by-step guide for the basic initial setup of the Kuberlab Application Management Platform. The tutorial contains information about the main features of our cloud automation product. It will help you to automate the following operations:
 * Infrastructure management
 * Application management
 * Deployment of your applications
-* Using public application in your cloud
+* Using public applications in your cloud
 
 ## Prerequisites
 
-First of all you need to login to our system and configure your account to allow us to perform all cloud automation on behalf of you.
+1 Source code account (one of Google, Github, Gitlab and Bitbucket).(Required for advance)
+2 Target cluster system to run the applications on (one of AWS, GCP or local server(s)).
+3 Model source code in Python or R.
+4 Kuberlab account (see how to get one below).
+
 
 * Open https://dev.kuberlab.io
 * Login using one of the requested types of account
