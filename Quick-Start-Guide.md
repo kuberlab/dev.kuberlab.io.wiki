@@ -18,7 +18,7 @@ A Kuberlab account is needed to use the platform. Once this is created, you will
 Follow the procedure below to set up your Kuberlab account:
 1. Go to the web page: https://go.kuberlab.io
 2. From the source code account choices, pick the one that you wish to use (the choices are Google, Github, Gitlab and Bitbucket) or Press SignUP button to create Kuberlab hosted account.
-
+![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
 3. You are sent to the login screen for your choice (if you aren’t logged in already there). Log into your account. If you are already logged into your source account, this is then linked automatically.
 4. Go to the ‘settings’ tab (click your login name at upper right, and then ‘settings’). Or, go to this link: https://go.kuberlab.io/settings/my
 
