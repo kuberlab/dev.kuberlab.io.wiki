@@ -1,4 +1,4 @@
-This tutorial shows how to create a new Project for Tensorflow development.
+This tutorial shows how to create a new Project for TensorFlow development.
 
 First, go to the Project page 
 
