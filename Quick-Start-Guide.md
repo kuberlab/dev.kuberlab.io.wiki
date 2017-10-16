@@ -42,11 +42,11 @@ Follow the procedure below to set up your Kuberlab account:
 
 ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_3.png)
 
-## Create a Project
+## Infrastructure
 
-Before you can do anything with an application, you need to create a project. 
+Before you can do anything with an application, you need to create an Infrastructure for your project. 
 
-1. From the main tab (click ‘Kuberlab’ at top left), click the button "Create first project".
+1. From the main tab (click ‘Kuberlab’ at the top left), click the button "Create new infrastructure".
 
 ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_4.png)
 
@@ -60,7 +60,7 @@ Your project is now created.![](https://github.com/kuberlab/dev.kuberlab.io/blob
 
 To run your application, you first need to add a cluster to your project. Before you do this, make sure that your Service Account has been added.
 
-1. Go to the ‘Clusters’ tab under your project, and click ‘Add Cluster’. You need to name your cluster, choose the Service Account that the cluster will run in (AWS, GCP etc), and provide a file name – this will be a yaml file describing the cluster that gets added to your repository along with another file called ‘clusters.yaml’ that contains a list of clusters that you added. ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_7.png) ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_8.png)
+1. Go to the ‘Clusters’ tab under your project, and click ‘Add Cluster’. You need to name your cluster, choose the Service Account that the cluster will run in (AWS, GCP etc), and provide a file name – this will be a YAML file describing the cluster that gets added to your repository along with another file called ‘clusters.yaml’ that contains a list of clusters that you added. ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_7.png) ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_8.png)
 
 2. Once the cluster is added, it needs to be started. Click on the 3 vertical dots to the right of the cluster status, and under actions, click ‘start’. If the cluster starts successfully, the status will change to ‘Running’. ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_9.png)
 
@@ -70,7 +70,7 @@ To run your application, you first need to add a cluster to your project. Before
 
 5. Another potential failure issue is not being allowed to create the cluster in the region specified. In this case, click on the cluster, and change the region specification in the clusters.yaml file. Press ‘save’.
 
-# Amazon zone where cluster is deployed.
+# Amazon zone where the cluster is deployed.
 
 zone: us-east-1a  ## change to us-east-1b
 
@@ -86,7 +86,7 @@ Under the Storage tab, click on the cluster description under "Account / Master 
 
 A Kubernetes [chart](https://github.com/kubernetes/helm/blob/master/docs/charts.md) is required to deploy an application to a cluster. If you know how to create your own chart, you can do this, and add the chart by clicking ‘Create First Chart’ on the main KuberLab screen.
 
-The easier way to create and deploy an application is to use the chart from an existing application in the Kuberlab catalog, and then modify it for your own. You can create an application by adding a model from the main Kuberlab screen, under the ‘Models’ tab. Click "Create ML model".
+The easier way to create and deploy an application is to use the chart from an existing application in the KuberLab catalog, and then modify it for your own. You can create an application by adding a proje from the main KuberLab screen, under the ‘Projects’ tab. Click "Create new project".
 
 ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_10.png)
 
@@ -100,4 +100,4 @@ The easier way to create and deploy an application is to use the chart from an e
 
 5. Check the resulting application file and hit ‘install’.
 
-Now you see your application configuration screens, that you can modify to configure your application. The configuration can be accessed by clicking on the three dots at the top right under the application screen, and clicking on ‘Edit’.
+Now you see your application configuration screens, that you can modify to configure your application. The configuration can be accessed by clicking on the three dots at the top right of the application screen, and clicking on ‘Edit’.
