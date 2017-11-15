@@ -38,20 +38,20 @@ You must have a Kuberlab account to use the platform. Once your account is creat
 
 ### Source Account Registration
 
-If you do not have a source account to store and host your model or application source code, you can create one with any of the following services at their respective sites:
-Google: [https://cloud.google.com/](https://cloud.google.com/)
-Github: [https://github.com/](https://github.com/)
-Gitlab: [https://gitlab.com/](https://about.gitlab.com/)
-Bitbucket: [https://bitbucket.org/](https://bitbucket.org/product)
+If you do not have a source account to store and host your model or application source code, you can create one with any of the following services at their respective sites:  
+Google: [https://cloud.google.com/](https://cloud.google.com/)  
+Github: [https://github.com/](https://github.com/)  
+Gitlab: [https://gitlab.com/](https://about.gitlab.com/)  
+Bitbucket: [https://bitbucket.org/](https://bitbucket.org/product)  
 
 6. Under ‘Service Accounts’, add and configure the cloud service account where you will run your cluster. Currently Kuberlab supports Google Cloud, AWS, and local Kubernetes clusters.
 ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_3.png)
 
 ### Cloud Account Registration
 
-If you do not have a cloud service account to run your cluster, you can create one with the following services at their respective sites:
-Google: [https://cloud.google.com/](https://cloud.google.com/)
-AWS: [https://aws.amazon.com/](https://aws.amazon.com/)
+If you do not have a cloud service account to run your cluster, you can create one with the following services at their respective sites:  
+Google: [https://cloud.google.com/](https://cloud.google.com/)  
+AWS: [https://aws.amazon.com/](https://aws.amazon.com/)  
 
 ## Infrastructure Creation
 
