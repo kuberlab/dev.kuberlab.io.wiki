@@ -28,13 +28,13 @@ You must have a Kuberlab account to use the platform. Once your account is creat
 
 1. Go to the web page: [https://go.kuberlab.io](https://dev.kuberlab.io)
 
-2. Sign in, either with your Email, or with one of the services listed below: Google, Github, Gitlab or Bitbucket. ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
+2. Sign in with your Email ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/login.png)
 
-3. If you sign up via one of the services listed in the previous step, and aren’t currently logged into that service, you will have to log into your account. If you are already logged into that service, it will be linked automatically as a source account.
+3. Wait for confirmation email and follow the instructions to confirm your registration. If you will not see the e-mail message from address "noreply@kuberlab.io", please check the Spam folder. If you did not receive confirmation e-mail, please contact support@kuberlab.com
 
-4. Go to your ‘Settings’ tab (click your login name in the upper right, and then ‘Settings’). You can go to the tab directly using this link: [https://go.kuberlab.io/settings/my](https://go.kuberlab.io/settings/my). ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_1.png)
+4. After logging in, go to ‘Settings’ page (click your user name in the upper right, and then ‘Settings’). You can go to the page directly using this link: [https://go.kuberlab.io/settings/my](https://go.kuberlab.io/settings/my). ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_1.png)
 
-5. Under ‘Services’, add and configure the source account that contains your application or model source code. If you signed up with your source account via one of the services listed in the second step, then it should have been automatically linked, and you should see it listed above the 'Add Service' button.  ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_2.png)
+5. Under ‘Services’, add and configure the source account that contains your application or model source code. ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_2.png)
 
 ### Source Account Registration
 
@@ -75,7 +75,7 @@ In order to run your application, you must add a cluster to your project. Make s
 2. Once the cluster is added, it needs to be started. Click on the 3 vertical dots to the right of the cluster status, and under actions, click ‘start’. If the cluster starts successfully, the status will change to ‘Running’. ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/image_9.png)
 It may take several minutes for a cluster start, depending on the cloud service provider and configuration.
 
-3. If the cluster does not start, and returns a status of 'Failed', check the log under ‘Tasks’. The logs are named by cluster name, and the latest is at the top. Click the ‘+’ to expand the log.
+3. If the cluster does not start and returns a status of 'Failed', check the log under ‘Tasks’. The logs are named by cluster name, and the latest is at the top. Click the ‘+’ to expand the log.
 
 ### Amazon Web Services
 
