@@ -28,7 +28,7 @@ You must have a Kuberlab account to use the platform. Once your account is creat
 
 1. Go to the web page: [https://go.kuberlab.io](https://dev.kuberlab.io)
 
-2. Sign up with your Email ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/signup3.png)
+2. Sign up with your Email ![](https://github.com/kuberlab/dev.kuberlab.io/blob/master/images/signup2.png)
 
 3. Wait for confirmation email and follow the instructions to confirm your registration. If you will not see the e-mail message from address "noreply@kuberlab.io", please check the Spam folder. If you did not receive confirmation e-mail, please contact support@kuberlab.com
 
